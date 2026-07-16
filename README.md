@@ -1,7 +1,7 @@
 # 💫 About Me:
 Final-Year Aeronautical Engineering Student<br>Passionate About Aerospace & Aircraft Design<br>Skilled in Python, MATLAB, CATIA, ANSYS & SolidWorks<br>Interested in CFD, FEA & Simulation<br>Open to Learning, Collaboration & Open-Source Projects
 
-
+ 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_shadarch_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sanjay.E) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@logic illa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanjaye122@gmail.com) 
 
