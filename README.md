@@ -1,5 +1,5 @@
 # 💫 About Me:
-Final-Year Aeronautical Engineering Student<br>Passionate About Aerospace & Aircraft Design<br>Skilled in Python, MATLAB, CATIA, ANSYS & SolidWorks<br>Interested in CFD, FEA & Simulation<br>Open to Learning, Collaboration & Open-Source Projects
+Final-Year Aeronautical Engineering Student<br>Passionate About Aerospace & Aircraft Design<br>Skilled in Python, MATLAB, CATIA, ANSYS & SolidWorks<br>Interested in CFD, FEA & Simulation<br>Open to Learning, Collaboration & Open-Source Projects 
 
  
 ## 🌐 Socials:
